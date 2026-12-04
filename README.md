@@ -1,3 +1,7 @@
-# dhbv499-crypto 的数据科学作品集
+# Data Science Portfolio
 
-CISC7204 L 班实践 09。首页为 index.md，页面模板在 _layouts/，两张项目图保存在 figures/。分析源文件位于同一账号的 data-science-project 仓库。GitHub Pages 使用 main 分支根目录。
+CISC7204 · Class L · dhbv499-crypto
+
+[Visit my portfolio](https://dhbv499-crypto.github.io/data-science-portfolio/) or [reproduce the birthday analysis](https://github.com/dhbv499-crypto/data-science-project).
+
+GitHub Pages builds the site from the root of the main branch. The homepage is in index.md, the page template is in _layouts/, and figures/ contains both charts.

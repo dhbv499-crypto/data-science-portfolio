@@ -1,32 +1,32 @@
 ---
 layout: portfolio
-title: dhbv499-crypto 的数据科学作品集
+title: Data Science Portfolio | dhbv499-crypto
 ---
 
-CISC7204 L 班 · dhbv499-crypto
+CISC7204 · Class L · dhbv499-crypto
 
-# 数据科学作品集
+# Data Science Portfolio
 
-我用 Python 研究日常生活里的概率问题。这次我想知道，一个班只要有 23 人，就很可能碰上同生日的同学，这个说法究竟该怎么理解？
+I use Python to explore probability questions from everyday life. For this project, I asked how a class of just 23 students can have a better than even chance of a shared birthday.
 
-**项目技能**　概率建模、蒙特卡洛模拟、Python 数据汇总、可视化。
+**Skills**　Probability modeling, Monte Carlo simulation, data visualization in Python.
 
-## 生日相同的概率，取决于你在问谁
+## Who shares a birthday?
 
-**项目状态：已完成分析**　·　[查看项目代码、汇总数据与复现说明](https://github.com/dhbv499-crypto/data-science-project)
+**Project status**　Analysis complete. [Explore the code, data and reproduction instructions](https://github.com/dhbv499-crypto/data-science-project).
 
-### 23 人是怎样成为分界点的？
+### Why does 23 mark the halfway point?
 
-![2至60人的班级，两种同生日事件的概率曲线](figures/probabilities.svg)
+![Probability of a birthday match for any pair and for a particular student, across classes of 2 to 60 students](figures/probabilities.svg)
 
-在生日独立、日期等可能的模型中，22 人班里出现同生日的概率为 47.57%。再来一人，概率升到 **50.73%**。一个 23 人班有 253 对同学可以相互比较；如果只关心其他人是否和自己同生日，就只有 22 次比较，对应的概率为 **5.86%**。
+Assume independent birthdays spread evenly across 365 days. In a class of 22, the probability that at least two people share a birthday is 47.57%. A 23rd student raises it to **50.73%**. There are 253 possible pairs in that class. A student asking whether anyone shares their own birthday has just 22 classmates to compare with, giving a probability of **5.86%**.
 
-### 看 100 个班，能有多少个出现重合？
+### What would we see in 100 classes?
 
-![200批模拟中，每批出现生日重合的班级数量分布](figures/sampling.svg)
+![Distribution of the number of classes with a shared birthday in 200 batches of 100 classes](figures/sampling.svg)
 
-我把 20,000 个模拟班分成 200 批。每批 100 个班，出现重合的最少有 40 个，最多有 63 个。合起来，10,206 个班至少有一对同生日，占 **51.03%**。这解释了为什么只观察一次年级调查，结果可能和理论值相差好几个百分点。
+Of 20,000 simulated classes, 10,206 had at least one birthday match (**51.03%**). Within individual batches of 100 classes, the count ranged from 40 to 63. A single survey can therefore differ from the theoretical percentage by several points.
 
-### 这个结果能用到真实班级吗？
+### Would real classes follow the same pattern?
 
-模型给每个日期相同的机会，忽略了闰日和出生季节差异。下一步可以用公开的按日出生人数作抽样权重，观察 23 人这条分界线是否移动。
+The model ignores leap days and seasonal variation in births. I would next repeat the simulation using observed daily birth frequencies to see whether the threshold moves.
